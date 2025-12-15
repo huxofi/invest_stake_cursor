@@ -1,36 +1,133 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+# Invest - Real Estate Investing Marketing Website
+
+A premium, animation-rich marketing website for real estate investing in Dubai and Saudi Arabia, built with Next.js, Tailwind CSS, and Framer Motion.
+
+## Features
+
+- **Modern Design**: High-end, app-like feel on the web with smooth animations
+- **Responsive**: Fully responsive design for mobile, tablet, and desktop
+- **Performance Optimized**: Built with Next.js App Router for optimal performance
+- **Accessibility**: WCAG compliant with keyboard navigation and screen reader support
+- **SEO Optimized**: Comprehensive metadata and Open Graph tags
+
+## Pages
+
+- `/` - Home page with hero, stats, how it works, property teaser, and testimonials
+- `/properties` - Properties listing with filters, grid view, and map toggle
+- `/saudi-arabia` - Saudi Arabia investment page with Vision 2030 theme
+- `/stakeone` - Premium full property ownership page
+- `/tiers-and-rewards` - Interactive tier system with referral calculator
+- `/golden-visa` - Golden Visa information with cost calculator and eligibility checklist
+- `/retirement-visa` - Retirement Visa information with cost calculator and eligibility checklist
+
+## Tech Stack
+
+- **Framework**: Next.js 16 (App Router)
+- **Styling**: Tailwind CSS
+- **Animations**: Framer Motion
+- **Icons**: Lucide React
+- **Font**: Montserrat (Google Fonts)
+- **TypeScript**: Full type safety
 
 ## Getting Started
 
-First, run the development server:
+### Prerequisites
 
+- Node.js 18+ 
+- npm or yarn
+
+### Installation
+
+1. Install dependencies:
 ```bash
-npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
+npm install
 ```
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+2. Run the development server:
+```bash
+npm run dev
+```
 
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
+3. Open [http://localhost:3000](http://localhost:3000) in your browser
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
+### Build for Production
 
-## Learn More
+```bash
+npm run build
+npm start
+```
 
-To learn more about Next.js, take a look at the following resources:
+## Project Structure
 
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
+```
+├── app/
+│   ├── layout.tsx          # Root layout with Header and Footer
+│   ├── page.tsx            # Home page
+│   ├── globals.css         # Global styles
+│   ├── properties/         # Properties page
+│   ├── saudi-arabia/       # Saudi Arabia page
+│   ├── stakeone/           # StakeOne page
+│   ├── tiers-and-rewards/  # Tiers & Rewards page
+│   ├── golden-visa/        # Golden Visa page
+│   └── retirement-visa/     # Retirement Visa page
+├── components/
+│   ├── Header.tsx           # Navigation header
+│   ├── Footer.tsx           # Site footer
+│   ├── AnimatedCounter.tsx # Animated number counter
+│   ├── Marquee.tsx         # Infinite scrolling marquee
+│   └── ui/                 # Reusable UI components
+└── public/                 # Static assets
+```
 
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
+## Key Features Implementation
 
-## Deploy on Vercel
+### Animations
+- Entrance animations with Framer Motion
+- Scroll-triggered animations
+- Hover effects and micro-interactions
+- Layout animations for filtering
+- Parallax scrolling (with reduced motion support)
 
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
+### Components
+- Reusable Card, Button components
+- Animated counters for statistics
+- Marquee for social proof
+- Accordion for FAQ/requirements
+- Interactive tier ladder
+- Cost calculators
 
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+### Accessibility
+- Semantic HTML
+- ARIA labels where needed
+- Keyboard navigation support
+- Reduced motion support
+- Focus states
+
+### SEO
+- Page-specific metadata
+- Open Graph tags
+- Twitter Card support
+- Semantic HTML structure
+
+## Color Palette
+
+- **Background White**: #FFFFFF
+- **Background Light Grey**: #F9FAFB
+- **Heading Text**: #0F172A
+- **Primary Accent (Teal)**: #00D09C
+- **Success Green**: #16A34A
+- **Saudi Emerald**: #10B981
+- **Trust Blue**: #1E3A8A
+- **Premium Dark**: #0B1220
+
+## Development Notes
+
+- All pages are client components for interactivity
+- Layout files contain page-specific metadata
+- Animations respect `prefers-reduced-motion`
+- Images use placeholder URLs (replace with actual images)
+- Analytics events are logged to console (integrate with your analytics service)
+
+## License
+
+Private project - All rights reserved
